@@ -26,6 +26,35 @@ remit, and each project reports its own status.
 | **Moon platform** | The MoonLn runtime and the Luna Script language |
 | **Luna Learn** | Education — courses and lessons for the ecosystem |
 
+```mermaid
+graph TD
+  LP["Luna Productions"]
+
+  subgraph divisions["Divisions"]
+    Neko["Neko AI"]
+    Anvil["Anvilluna"]
+    Moon["Moon platform"]
+    Learn["Luna Learn"]
+  end
+
+  LP --> Neko
+  LP --> Anvil
+  LP --> Moon
+  LP --> Learn
+
+  Neko --> AvanT["AvanT · C++20"]
+  Neko --> NCT["Neko Code training · Python"]
+  Neko --> Luna1["Luna 1 · private"]
+
+  Moon --> MoonLn["MoonLn · Rust"]
+  Moon --> LS["Luna Script · paused"]
+
+  Learn --> LL["Luna Learn platform"]
+  Learn --> Docs["Luna Docs"]
+
+  LS -. "built on" .-> MoonLn
+```
+
 ## Projects
 
 | Project | What it is | Stack | Status |
