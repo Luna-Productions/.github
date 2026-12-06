@@ -8,7 +8,7 @@
 
 [Documentation](https://luna-productions.github.io/luna-docs/) &nbsp;·&nbsp;
 [Projects](https://luna-productions.github.io/luna-docs/#/projects) &nbsp;·&nbsp;
-[Luna Learn](https://luna-productions.github.io/luna-docs/#/learn) &nbsp;·&nbsp;
+[Luna Learn](https://luna-learn.pages.dev/) &nbsp;·&nbsp;
 [Contributing](https://luna-productions.github.io/luna-docs/#/contributing)
 
 [![Luna Learn CI](https://github.com/Luna-Productions/Luna-learn/actions/workflows/ci.yml/badge.svg)](https://github.com/Luna-Productions/Luna-learn/actions/workflows/ci.yml)
@@ -18,15 +18,19 @@
 
 ---
 
-Luna Productions is a parent company, not a product. Four groups sit under it, each with a different
-remit, and each project reports its own status.
+Luna Productions is a parent company, not a product. Two divisions sit under it,
+each with a different remit, and Luna Productions also runs its own projects.
+Each project reports its own status.
 
 | Division | Remit |
 | --- | --- |
 | **Neko AI** | Artificial intelligence — AvanT, the Neko Code training programme, Luna 1 |
-| **Anvilluna** | Developer tools |
+| **Anviluna** | Developer tools |
+
+| Own project | Remit |
+| --- | --- |
 | **Moon platform** | The MoonLn runtime and the Luna Script language |
-| **Luna Learn** | Education — courses and lessons for the ecosystem |
+| **Luna Learn** | Education — a documentation library, in books and chapters, so people can learn the ecosystem |
 
 ```mermaid
 graph TD
@@ -34,7 +38,10 @@ graph TD
 
   subgraph divisions["Divisions"]
     Neko["Neko AI"]
-    Anvil["Anvilluna"]
+    Anvil["Anviluna"]
+  end
+
+  subgraph own["Luna Productions' own projects"]
     Moon["Moon platform"]
     Learn["Luna Learn"]
   end
@@ -51,7 +58,7 @@ graph TD
   Moon --> MoonLn["MoonLn · Rust"]
   Moon --> LS["Luna Script · paused"]
 
-  Learn --> LL["Luna Learn platform"]
+  Learn --> LL["Luna Learn · books and chapters"]
   Learn --> Docs["Luna Docs"]
 
   LS -. "built on" .-> MoonLn
@@ -65,8 +72,14 @@ graph TD
 | [**MoonLn**](https://github.com/Luna-Productions/MoonLn-Runtime) | Central runtime of the Moon ecosystem. Loads compiled modules, manages their memory, and exposes one stable boundary through a C ABI. | Rust | Phase 2 · development |
 | [**Luna Script**](https://github.com/Luna-Productions/lunasc) | A language built on the MoonLn runtime, not inside it. | Language design | paused |
 | [**Neko Code — Training**](https://github.com/Luna-Productions/neko-code-training) | Specification and data tooling for a software engineering model. | Python | development |
-| [**Luna Learn**](https://github.com/Luna-Productions/Luna-learn) | Learning platform: three courses, nine written lessons, React front end and .NET API. | TypeScript · C# | development |
+| [**Luna Learn**](https://luna-learn.pages.dev/) | Documentation library: three books, nine written chapters, React front end and .NET API. | TypeScript · C# | development |
 | [**Luna Docs**](https://github.com/Luna-Productions/luna-docs) | Company and ecosystem documentation, published on GitHub Pages. | React · TypeScript | shipped |
+
+Luna 1 is private work under Neko AI: there is no public repository and no
+public model weights. That is deliberate, not a missing link.
+
+Anviluna currently has no public repository. That is the state of the division,
+not an omission — its work is published when it exists.
 
 ## How status is reported
 
@@ -85,7 +98,7 @@ implying otherwise.
 
 - Read the [documentation](https://luna-productions.github.io/luna-docs/) for the company, the
   divisions and every project.
-- Work through [Luna Learn](https://github.com/Luna-Productions/Luna-learn) for a guided tour of the
+- Work through [Luna Learn](https://luna-learn.pages.dev/) for a guided tour of the
   architecture.
 - Check each repository's README for build instructions and its current limits.
 
