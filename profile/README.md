@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Luna-Productions/luna-docs/main/public/brand/luna-mark.svg" width="64" height="64" alt="Luna Productions">
+
 # Luna Productions
 
 **Building the Luna Ecosystem: artificial intelligence, systems software, and the tools around them.**
